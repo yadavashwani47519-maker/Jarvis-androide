@@ -1,0 +1,5 @@
+Place your Android-targeted custom Porcupine keyword model here and name it:
+hey_jarvis_android.ppn
+
+Generate it in Picovoice Console > Porcupine > phrase "Hey JARVIS" > Platform Android.
+The .ppn model is required; it cannot be generated locally by this starter project.
